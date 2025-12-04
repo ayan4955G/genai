@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run main.py (prompt)",
+      "type": "python",
+      "request": "launch",
+      "program": "E:\\gen ai\\prompt\\main.py",
+      "cwd": "E:\\gen ai\\prompt",
+      "console": "integratedTerminal"
+    }
+  ]
+}
